@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hubneura": {
+      "url": "https://hubneura.com/mcp/server",
+      "headers": {
+        "Authorization": "Bearer YOUR_TOKEN"
+      }
+    }
+  }
+}

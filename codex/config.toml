@@ -1,0 +1,6 @@
+# ~/.codex/config.toml  or  .codex/config.toml in a trusted project
+# The token stays in the environment. Codex reads the variable name, not the secret.
+
+[mcp_servers.hubneura]
+url = "https://hubneura.com/mcp/server"
+bearer_token_env_var = "HUBNEURA_MCP_TOKEN"
