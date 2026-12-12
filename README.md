@@ -14,6 +14,21 @@ The same token is limited to one workspace. **Send messages** and **Publish** st
 
 Full tool list and the security rules: [hubneura.com/engines/mcp-server](https://hubneura.com/engines/mcp-server).
 
+## Instagram from Claude Code
+
+Publishing uses the Instagram account connected to the workspace. The first `social_post` call returns a preview and does not publish. Pages:
+
+- [Instagram MCP](https://hubneura.com/engines/instagram-mcp) — schedule and publish
+- [Instagram analytics](https://hubneura.com/engines/instagram-analytics) — private stats as groups, no follower names
+- [WhatsApp MCP](https://hubneura.com/engines/whatsapp-mcp) — inbox, templates, and one message after a confirm code
+
+```bash
+claude mcp add --transport http hubneura https://hubneura.com/mcp/server \
+  --header "Authorization: Bearer YOUR_TOKEN"
+```
+
+Replace `YOUR_TOKEN` with the token from the workspace. Then paste a prompt from [`prompts/instagram.md`](prompts/instagram.md). Ask for `whoami` before a post.
+
 ## Clients
 
 | Client | Example |
